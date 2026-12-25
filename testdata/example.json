@@ -1,0 +1,16 @@
+{
+  "preview": {
+    "campaignNamePrefix": "PW-Preview",
+    "dialMode": "Preview",
+    "user1": "",
+    "user2": "",
+    "queue1": "",
+    "queue2": "",
+    "timezone": "Asia/Kolkata",
+    "phoneNumber": "",
+    "datasetPath": "fixtures/DS_WithoutTZ.csv"
+  },
+  "fixtures": {
+    "previewDatasetWithoutTz": "fixtures/DS_WithoutTZ.csv"
+  }
+}

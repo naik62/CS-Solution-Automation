@@ -1,0 +1,27 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Python / local caches
+**/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local overrides (optional). Root `.env` IS tracked in this personal repo
+# (lab values also on Confluence; owner choice for naik62/CS-Solution-Automation).
+.env.local
+.env.*.local
+
+# Env file backups (redundant with tracked .env)
+/backups/env/
+
+# Lab-specific test data overrides
+testdata/local.json
+
+
